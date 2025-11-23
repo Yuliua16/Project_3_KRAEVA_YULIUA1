@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: Times, Times New Roman, serif;
+}
+
+body {
+    background: linear-gradient(45deg, rgb(140, 119, 231) 42%, rgb(165, 38, 214));
+}
+
+.header {
+  display: flex;                    
+  justify-content: space-evenly; 
+   width: 100%;
+  position: fixed;
+  top: 0;
+ 
+  z-index: 100;
+
+  align-items: center;              
+  padding: 15px 50px;               
+  background-color: opacity: .3;           
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+   padding: auto;} 
+
+.logo {
+  display: flex;                   
+  align-items: center;             
+}
+
+.logo .mozg {
+  height: 30px;                    
+  margin-right: 10px;               
+}
+
+.logo span {
+  font-size: 16px;                 
+  font-weight: bold;                
+  color: white;                      
+}
+
+.nav {
+  display: flex;                   
+}
+
+.nav .item {
+  margin-left: 25px;                
+  text-decoration: none;            
+  color: white;                                    
+  font-size: 16px;                  
+  transition: color 0.2s;           
+}
+
+.nav .item:hover {
+  color: #007BFF;                   
+}
+
+.glav {
+  display: flex;                  
+  flex-direction: column;           
+  align-items: center;              
+  text-align: center;               
+  padding: 30px 20px; 
+  margin-top: 3%;           
+}
+
+.glav1 {
+  font-size: 36px;                 
+  margin-bottom: 15px;              
+  color: white;                   
+  line-height: 1.4;                
+}
+
+.glav2 {
+  font-size: 18px;                 
+  margin-bottom: 30px;              
+  color: white;                     
+  line-height: 1.6;                
+}
+
+.new1 {
+  padding: 12px 30px;              
+  font-size: 16px;                  
+  color: #fff;                     
+  background-color: #d4569c;        
+  border: none;                     
+  border-radius: 5px;              
+  cursor: pointer;   
+  border-radius: 20px;               
+  transition: background-color 0.3s; 
+}
+
+.new1:hover {
+  background-color: #4e2258;      
+}
+
+section.chto {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+section.chto h1.chto2 {
+    font-size: 12 px;
+    margin-bottom: 30px;
+    color: black;
+    font-weight: bold;
+}
+
+.newes {
+    display: flex;
+    justify-content: center;     
+    align-items: center;          
+    gap: 24px;                  
+    flex-wrap: nowrap;            
+}
+
+.card {
+    background: white;
+    border-radius: 14px;         
+    padding: 24px;
+    width: 280px;
+    box-sizing: border-box;
+    text-align: center;
+    height: 260px;
+    box-shadow:-18px 1px 8px -8px rgba(19, 34, 216, 0.42);
+    position: relative;
+}
+
+.card img {
+    margin-bottom: 16px;
+}
+
+.card h2 {
+    font-size: 10 px;
+    margin: 12px 0;
+    color: black;
+}
+
+.card span {
+    font-size: 0.95rem;
+    color: black;
+    line-height: 1.5;
+}
+
+section.gde {
+    background: linear-gradient(45deg, rgb(140, 119, 231) 42%, rgb(165, 38, 214));
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 140px;
+}
+
+section.gde h1.gde2 {
+    display: flex;
+    justify-content: center;
+    font-size: 12 px;
+    margin-bottom: 30 px;
+    color: white;
+    font-weight: bold;
+    padding: 40px 20px;
+    
+}
+
+.newer2 {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: nowrap;  
+}
+
+.card1 {
+    background: rgba(98, 50, 143, 0);
+    border-radius: 12px;
+    padding: 24px;
+    width: 280px;
+    box-sizing: border-box;
+    text-align: center;
+    box-shadow: -5px 0 10px -4px rgb(230, 227, 226);
+}
+
+.card1 img, .komp, .rechi, .analiz {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.card1 img {
+    margin-right: 10px;
+    height: 20px;
+}
+
+ .komp, .rechi, .analiz {
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #eef12f;
+    text-align: center;
+}
+
+.card1 .span3 {
+    display: block;
+    margin-top: 12px;
+    font-size: 0.95rem;
+    color: white;
+    line-height: 1.5;
+    text-align: center;
+}
+
+section.kak {
+    background-color: white;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+section.kak h1.kak2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #000000;
+    text-align: center;
+    font-weight: bold;
+}
+
+.nova {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    width: 100%;
+    max-width: 720px;
+}
+
+.item1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: #fafafa;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    line-height: 1.5;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+footer {
+    color: white;              
+    text-align: center;        
+     padding: 60px 20px; 
+    font-family: Times, Times New Roman, serif;
+    line-height: 1.6; 
+}
+
+footer h1 {
+    font-size: 2rem;
+    margin-bottom: 24px;
+    font-weight: bold;
+}
+
+footer p {
+    font-size: 1.05rem;
+    margin: 12px 0;
+    max-width: 800px;          
+    margin-left: auto;
+    margin-right: auto;
+}
+
+footer p i {
+    font-style: italic;
+    color: #e0e0ff;           
+}
+
+ 
